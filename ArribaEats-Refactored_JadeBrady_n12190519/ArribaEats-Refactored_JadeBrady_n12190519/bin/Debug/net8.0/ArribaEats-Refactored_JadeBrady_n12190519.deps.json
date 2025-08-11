@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ArribaEats-Refactored_JadeBrady_n12190519/1.0.0": {
+        "runtime": {
+          "ArribaEats-Refactored_JadeBrady_n12190519.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArribaEats-Refactored_JadeBrady_n12190519/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
